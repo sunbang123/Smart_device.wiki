@@ -23,6 +23,8 @@ void loop() {
 
 ## 설정
 
+0. 장치 드라이버를 [다운로드](https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers)  한다.
+
 1. 제어판>하드웨어 및 소리>장치관리자 창을 띄운다.
 
 ![스크린샷(9)](https://user-images.githubusercontent.com/93497158/224255467-1ab0ddd9-727e-4662-9139-ef1068261994.png)
