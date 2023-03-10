@@ -23,7 +23,7 @@ void loop() {
 
 ## 설정
 
-0. 장치 드라이버를 [다운로드](https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers)  한다.
+0. CP210x USB 드라이버를 [다운로드](https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers)  한다.
 
 1. 제어판>하드웨어 및 소리>장치관리자 창을 띄운다.
 
