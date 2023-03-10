@@ -18,7 +18,7 @@ SELECT 창에 ESP32 DEV MODULE를 선택한 후 -> 버튼을 눌러 컴파일(co
 
 ![스크린샷(11)](https://user-images.githubusercontent.com/93497158/224256159-5f9a6ad9-3aeb-4573-9e47-6d5455cb2ba8.png)
 
-컴파일링이 진행될동안 장치의 오른쪽 버튼을 5초 누른다.
+컴파일링이 진행될동안 장치의 오른쪽 버튼(리셋, 전원공급버튼)을 5초 누른다.
 ![KakaoTalk_20230310_165821671](https://user-images.githubusercontent.com/93497158/224257303-f01b9aa9-88b2-462d-b71d-9f90cb7d00fd.jpg)
 
 컴파일이 성공하면 아래의 화면처럼 출력이 되는걸 볼 수 있습니다.
@@ -29,18 +29,18 @@ SELECT 창에 ESP32 DEV MODULE를 선택한 후 -> 버튼을 눌러 컴파일(co
 ## 코드
 ```
 int LED_BUILTIN = 2;
-// the setup function runs once when you press reset or power the board
+// 리셋을 누르거나 보드에 전원을 공급할 때 설정 기능이 한 번 실행됩니다.
 void setup() {
-  // initialize digital pin LED_BUILTIN as an output.
+  // 디지털 핀 LED 초기화_출력으로 내장됨.
   pinMode(LED_BUILTIN, OUTPUT);
 }
 
-// the loop function runs over and over again forever
+// 루프문을 통해서 LED가 켜졌다 꺼졌다를 계속 반복하도록 합니다.
 void loop() {
-  digitalWrite(LED_BUILTIN, HIGH);  // turn the LED on (HIGH is the voltage level)
-  delay(1000);                      // wait for a second
-  digitalWrite(LED_BUILTIN, LOW);   // turn the LED off by making the voltage LOW
-  delay(1000);                      // wait for a second
+  digitalWrite(LED_BUILTIN, HIGH);  // LED를 켭니다(HIGH는 전압 레벨)
+  delay(1000);                      // 지연시간 1초
+  digitalWrite(LED_BUILTIN, LOW);   // 전압을 낮게 하여 LED를 끕니다.
+  delay(1000);                      // 지연시간 1초
 }
 ```
 
