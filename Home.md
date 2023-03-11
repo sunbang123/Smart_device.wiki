@@ -27,7 +27,7 @@ void loop() {
 
 1. 제어판>하드웨어 및 소리>장치관리자 창을 띄운다.
 
-![스크린샷(9)](https://user-images.githubusercontent.com/93497158/224255467-1ab0ddd9-727e-4662-9139-ef1068261994.png)
+![스크린샷(9)](https://user-images.githubusercontent.com/93497158/224255467-1ab0ddd9-727e-4662-9139-ef1068261994.png){: width="100px" height="100px"}
 <br><br>
 2. COM 번호를 확인한 후 아두이노에서 Tool>Port>(올바른 COM 번호) 를 눌러준다.
 
