@@ -27,26 +27,26 @@ void loop() {
 
 1. 제어판>하드웨어 및 소리>장치관리자 창을 띄운다.
 
-![스크린샷(9)](https://user-images.githubusercontent.com/93497158/224255467-1ab0ddd9-727e-4662-9139-ef1068261994.png){: width="100px" height="100px"}
+<img src="https://user-images.githubusercontent.com/93497158/224255467-1ab0ddd9-727e-4662-9139-ef1068261994.png" width="700"/>
 <br><br>
 2. COM 번호를 확인한 후 아두이노에서 Tool>Port>(올바른 COM 번호) 를 눌러준다.
 
-![스크린샷(10)](https://user-images.githubusercontent.com/93497158/224255916-88fb7011-6a34-4b21-9697-6573ca449327.png)
+<img src="https://user-images.githubusercontent.com/93497158/224255916-88fb7011-6a34-4b21-9697-6573ca449327.png" width="700"/>
 <br><br>
 3. Tools>Bord>ESP32>ESP32 DEV MODULE을 선택한다. 
 
-![스크린샷(12)](https://user-images.githubusercontent.com/93497158/224256524-dbf7c132-9952-4225-be19-66711a8e16d2.png)
+<img src="https://user-images.githubusercontent.com/93497158/224256524-dbf7c132-9952-4225-be19-66711a8e16d2.png" width="700"/>
 <br><br>
 4. SELECT 창에 ESP32 DEV MODULE를 선택한 후 -> 버튼을 눌러 컴파일(compile)해준다.
 
-![스크린샷(11)](https://user-images.githubusercontent.com/93497158/224256159-5f9a6ad9-3aeb-4573-9e47-6d5455cb2ba8.png)
+<img src="https://user-images.githubusercontent.com/93497158/224256159-5f9a6ad9-3aeb-4573-9e47-6d5455cb2ba8.png" width="700"/>
 <br><br>
 5. 컴파일링이 진행될동안 장치의 오른쪽 버튼(리셋버튼)을 5초 누른다.
-![KakaoTalk_20230310_165821671](https://user-images.githubusercontent.com/93497158/224257303-f01b9aa9-88b2-462d-b71d-9f90cb7d00fd.jpg)
+<img src="https://user-images.githubusercontent.com/93497158/224257303-f01b9aa9-88b2-462d-b71d-9f90cb7d00fd.jpg" width="700"/>
 <br><br>
 6. 컴파일이 성공하면 아래의 화면처럼 출력이 되는걸 볼 수 있습니다.
 
-![아두이노](https://user-images.githubusercontent.com/93497158/224256820-8082baf9-ff0d-4355-9396-7518b5d076a0.png)
+<img src="https://user-images.githubusercontent.com/93497158/224256820-8082baf9-ff0d-4355-9396-7518b5d076a0.png" width="700"/>
 
 ## 에러
 
