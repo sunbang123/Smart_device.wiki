@@ -1,5 +1,5 @@
 
-# ESP32 Blink 과제
+# ESP32 Blink(점멸) 과제
 
 
 ## 코드
