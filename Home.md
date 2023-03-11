@@ -25,9 +25,10 @@ void loop() {
 
 - ESP32는 아두이노에서 공식적으로 지원하는 보드가 아니기 때문에, 보드를 따로 지정해야 합니다.
 
-0. CP210x USB 드라이버를 [다운로드](https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers) 해서 운영체제에 맞게 설치합니다.
+#### 장치 드라이버 설치
+- CP210x USB 드라이버를 [다운로드](https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers) 해서 운영체제에 맞게 설치합니다.
 
-1-0. 아두이노에서 지정보드 설정 방법
+#### 아두이노에서 지정보드 설정
 
 1-1. 제어판>하드웨어 및 소리>장치관리자 창을 띄운다.
 
@@ -44,15 +45,18 @@ void loop() {
 <img src="https://user-images.githubusercontent.com/93497158/224256524-dbf7c132-9952-4225-be19-66711a8e16d2.png" width="700"/>
 <br><br>
 
-2-0. 컴파일링 및 실행
+#### 컴파일링 및 실행
 
 2-1. SELECT 창에 ESP32 DEV MODULE를 선택한 후 -> 버튼을 눌러 컴파일(compile)해준다.
 
 <img src="https://user-images.githubusercontent.com/93497158/224256159-5f9a6ad9-3aeb-4573-9e47-6d5455cb2ba8.png" width="700"/>
+
 <br><br>
 
 2-2. 컴파일링이 진행될동안 장치의 오른쪽 버튼(리셋버튼)을 5초 누른다.
+
 <img src="https://user-images.githubusercontent.com/93497158/224460731-eed3ae6c-719b-4d19-8f21-adef0436958c.jpg" width="700"/>
+
 <br><br>
 
 
@@ -67,7 +71,11 @@ void loop() {
 
 <img src="https://user-images.githubusercontent.com/93497158/224262609-ee2240f7-5b31-4d30-8cd3-5ab69a233d71.png" width="700"/>
 
+<br><br>
+
 - 에러코드
+<br>
+
 ```
 Sketch uses 235913 bytes (17%) of program storage space. Maximum is 1310720 bytes.
 Global variables use 22056 bytes (6%) of dynamic memory, leaving 305624 bytes for local variables. Maximum is 327680 bytes.
