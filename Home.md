@@ -21,36 +21,42 @@ void loop() {
 ```
 
 
-## 설정
+## 실행 보고서
 
-0. CP210x USB 드라이버를 [다운로드](https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers)  한다.
+- ESP32는 아두이노에서 공식적으로 지원하는 보드가 아니기 때문에, 보드를 따로 지정해야 합니다.
 
-1. 제어판>하드웨어 및 소리>장치관리자 창을 띄운다.
+0. CP210x USB 드라이버를 [다운로드](https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers) 해서 운영체제에 맞게 설치합니다.
+
+1-0. 아두이노에서 지정보드 설정 방법
+
+1-1. 제어판>하드웨어 및 소리>장치관리자 창을 띄운다.
 
 <img src="https://user-images.githubusercontent.com/93497158/224255467-1ab0ddd9-727e-4662-9139-ef1068261994.png" width="700"/>
 <br><br>
 
-2. COM 번호를 확인한 후 아두이노에서 Tool>Port>(올바른 COM 번호) 를 눌러준다.
+1-2. COM 번호를 확인한 후 아두이노에서 Tool>Port>(올바른 COM 번호) 를 눌러준다.
 
 <img src="https://user-images.githubusercontent.com/93497158/224255916-88fb7011-6a34-4b21-9697-6573ca449327.png" width="700"/>
 <br><br>
 
-3. Tools>Bord>ESP32>ESP32 DEV MODULE을 선택한다. 
+1-3. Tools>Bord>ESP32>ESP32 DEV MODULE을 선택한다. 
 
 <img src="https://user-images.githubusercontent.com/93497158/224256524-dbf7c132-9952-4225-be19-66711a8e16d2.png" width="700"/>
 <br><br>
 
-4. SELECT 창에 ESP32 DEV MODULE를 선택한 후 -> 버튼을 눌러 컴파일(compile)해준다.
+2-0. 컴파일링 및 실행
+
+2-1. SELECT 창에 ESP32 DEV MODULE를 선택한 후 -> 버튼을 눌러 컴파일(compile)해준다.
 
 <img src="https://user-images.githubusercontent.com/93497158/224256159-5f9a6ad9-3aeb-4573-9e47-6d5455cb2ba8.png" width="700"/>
 <br><br>
 
-5. 컴파일링이 진행될동안 장치의 오른쪽 버튼(리셋버튼)을 5초 누른다.
+2-2. 컴파일링이 진행될동안 장치의 오른쪽 버튼(리셋버튼)을 5초 누른다.
 <img src="https://user-images.githubusercontent.com/93497158/224460731-eed3ae6c-719b-4d19-8f21-adef0436958c.jpg" width="700"/>
 <br><br>
 
 
-6. 컴파일이 성공하면 아래의 화면처럼 출력이 되는걸 볼 수 있습니다.
+2-3. 컴파일이 성공하면 아래의 화면처럼 출력이 되는걸 볼 수 있습니다.
 
 <img src="https://user-images.githubusercontent.com/93497158/224256820-8082baf9-ff0d-4355-9396-7518b5d076a0.png" width="700"/>
 
