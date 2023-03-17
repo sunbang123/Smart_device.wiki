@@ -35,12 +35,12 @@ void loop() {
 <img src="https://user-images.githubusercontent.com/93497158/224255467-1ab0ddd9-727e-4662-9139-ef1068261994.png" width="700"/>
 <br><br>
 
-1-2. 포트 번호(COM)를 확인한 후 아두이노에서 Tool>Port>(올바른 포트 번호) 를 선택한다.
+1-2. 제어판에서 포트 번호(COM)를 확인한 후 아두이노에서 Tool>Port>(올바른 포트 번호) 를 선택한다.
 
 <img src="https://user-images.githubusercontent.com/93497158/224255916-88fb7011-6a34-4b21-9697-6573ca449327.png" width="700"/>
 <br><br>
 
-1-3. Tools>Bord>ESP32>ESP32 DEV MODULE을 선택한다. 
+1-3. IDE에서 Tools>Bord>ESP32>ESP32 DEV MODULE(장치 모듈)을 선택한다. 
 
 <img src="https://user-images.githubusercontent.com/93497158/224256524-dbf7c132-9952-4225-be19-66711a8e16d2.png" width="700"/>
 <br><br>
