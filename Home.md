@@ -23,7 +23,7 @@ void loop() {
 
 ## 실행 보고서
 
-- ESP32는 아두이노에서 공식적으로 지원하는 보드가 아니기 때문에, 보드를 따로 지정해야 합니다.
+- ESP32-S를 통해 실습해보도록 하겠습니다.
 
 #### 장치 드라이버 설치
 - CP210x USB 드라이버를 [다운로드](https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers) 해서 운영체제에 맞게 설치합니다.
