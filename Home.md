@@ -35,7 +35,7 @@ void loop() {
 <img src="https://user-images.githubusercontent.com/93497158/224255467-1ab0ddd9-727e-4662-9139-ef1068261994.png" width="700"/>
 <br><br>
 
-1-2. COM 번호를 확인한 후 아두이노에서 Tool>Port>(올바른 COM 번호) 를 눌러준다.
+1-2. 포트 번호(COM)를 확인한 후 아두이노에서 Tool>Port>(올바른 포트 번호) 를 선택한다.
 
 <img src="https://user-images.githubusercontent.com/93497158/224255916-88fb7011-6a34-4b21-9697-6573ca449327.png" width="700"/>
 <br><br>
