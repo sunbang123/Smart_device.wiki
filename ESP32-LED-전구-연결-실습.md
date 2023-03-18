@@ -65,9 +65,7 @@ void loop() {
 - GND 회로가 잘 연결되어 있는지 확인 합니다.
 </br></br>
 
-<img src="https://user-images.githubusercontent.com/93497158/226109528-e3878384-81c5-4d81-8a68-d446ad563315.jpg" width="700"/>
-
-- 위의 그림과 같이 LED의 +극 방향이 올바르게 연결되었는지 확인 합니다.
+- LED의 +극 방향이 올바르게 연결되었는지 확인 합니다.
 - 또한, LED 22 핀에 회로가 적절하게 연결되었는지 확인 합니다. (GPIO22)
 
 <img src="https://user-images.githubusercontent.com/93497158/226108429-c28a901e-9c10-4a50-a3c5-64241d17e3df.jpg" width="300"/>
