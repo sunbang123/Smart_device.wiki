@@ -34,35 +34,20 @@ void loop() {
 
 1-1. 제어판>하드웨어 및 소리>장치관리자 창을 띄운다.
 
-<img src="https://user-images.githubusercontent.com/93497158/224255467-1ab0ddd9-727e-4662-9139-ef1068261994.png" width="700"/>
-<br><br>
-
 1-2. 제어판에서 포트 번호(COM)를 확인한 후 IDE에서 Tool>Port>(올바른 포트 번호) 를 선택한다.
 
-<img src="https://user-images.githubusercontent.com/93497158/224255916-88fb7011-6a34-4b21-9697-6573ca449327.png" width="700"/>
-<br><br>
-
 1-3. IDE에서 Tools>Bord>ESP32>ESP32 DEV MODULE(장치 모듈)을 선택한다. 
-
-<img src="https://user-images.githubusercontent.com/93497158/224256524-dbf7c132-9952-4225-be19-66711a8e16d2.png" width="700"/>
-<br><br>
 
 #### 컴파일링 및 실행
 
 2-1. SELECT 창에 ESP32 DEV MODULE를 선택한 후 -> 버튼을 눌러 컴파일(compile)해준다.
 
-<img src="https://user-images.githubusercontent.com/93497158/224256159-5f9a6ad9-3aeb-4573-9e47-6d5455cb2ba8.png" width="700"/>
-
-<br><br>
-
-2-2. 컴파일링이 진행될동안 장치의 오른쪽 버튼(리셋버튼)을 5초 누른다.
-
-<img src="https://user-images.githubusercontent.com/93497158/224460731-eed3ae6c-719b-4d19-8f21-adef0436958c.jpg" width="700"/>
-
-<br><br>
-
+2-2. 컴파일링이 진행될동안 장치의 오른쪽 버튼(전원공급 버튼)을 5초 누른다.
 
 2-3. 컴파일이 성공하면 아래의 화면처럼 출력이 되는걸 볼 수 있습니다.
+
+<img src="https://user-images.githubusercontent.com/93497158/226109475-e5d0feb6-a0e2-41fb-8f4d-595bc4a7726a.png" width="700"/>
+</br></br>
 
 
 ## 에러
@@ -70,6 +55,20 @@ void loop() {
 <img src="https://user-images.githubusercontent.com/93497158/226109062-745f6627-1aba-4f83-acc6-1b80acc81bf6.png" width="700"/>
 
 - 장치의 연결 순서를 잘못했을 때 위와 같은 에러가 발생할 수 있습니다.
+</br></br>
+
+<img src="https://user-images.githubusercontent.com/93497158/226109525-e6cfe4f8-c259-4337-adc9-0e9d4371e116.jpg" width="700"/>
+</br></br>
+
+- GND는 아두이노 보드의 그라운드(Ground)를 의미합니다. 그라운드는 전기 회로에서 전하가 흐르는 기준점으로, 전기적으로 중립적인 지점입니다.
+- 전기 회로를 구성할 때 GND 핀들은 전기 회로에서 전압을 조절하거나 전기 신호를 처리합니다.
+- GND 회로가 잘 연결되어 있는지 확인 합니다.
+</br></br>
+
+<img src="https://user-images.githubusercontent.com/93497158/226109528-e3878384-81c5-4d81-8a68-d446ad563315.jpg" width="700"/>
+
+- 위의 그림과 같이 LED의 +극 방향이 올바르게 연결되었는지 확인 합니다.
+- 또한, LED 22 핀에 회로가 적절하게 연결되었는지 확인 합니다.
 
 ## 정상 실행 결과
 
