@@ -1,7 +1,27 @@
 ## 코드
 
 ```
+int LED_BUILTIN = 22; // 내장 LED가 연결된 디지털 핀 번호를 상수 22로 설정합니다.
+// 리셋을 누르거나 보드에 전원을 공급할 때 설정 기능이 한 번 실행됩니다.
+void setup() {
+  // 디지털 핀 LED 초기화_출력으로 내장됨.
+  pinMode(LED_BUILTIN, OUTPUT);
+}
+
+// 루프문을 통해서 LED가 켜졌다 꺼졌다를 계속 반복하도록 합니다.
+void loop() {
+  digitalWrite(LED_BUILTIN, HIGH);  // LED를 켭니다(HIGH는 전압 레벨)
+  delay(1000);                      // 지연시간 1초
+  digitalWrite(LED_BUILTIN, LOW);   // 전압을 낮게 하여 LED를 끕니다.
+  delay(1000);                      // 지연시간 1초
+}
 ```
+
+- 사용된 함수
+ - setup() : 내장 LED가 연결된 디지털 핀을 출력으로 설정합니다.
+ - loop() : 내장 LED를 켭니다.;를 사용하여 합니다.
+ - delay(1000) : 1초 동안 대기합니다.
+
 
 ## 실행 보고서
 
