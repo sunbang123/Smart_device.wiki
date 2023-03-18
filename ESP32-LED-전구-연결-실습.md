@@ -27,6 +27,10 @@ void loop() {
 
 ## 에러
 
+<img src="https://user-images.githubusercontent.com/93497158/226109062-745f6627-1aba-4f83-acc6-1b80acc81bf6.png" width="700"/>
+
+- 장치의 연결 순서를 잘못했을 때 위와 같은 에러가 발생할 수 있습니다.
+
 ## 정상 실행 결과
 
 <img src="https://user-images.githubusercontent.com/93497158/226108429-c28a901e-9c10-4a50-a3c5-64241d17e3df.jpg" width="300"/>
