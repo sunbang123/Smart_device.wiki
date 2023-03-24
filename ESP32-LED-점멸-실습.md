@@ -62,5 +62,6 @@ void loop() {
 ## 정상 실행 결과
 
 
-https://user-images.githubusercontent.com/93497158/226108432-39784a2d-afa5-4850-a6ae-2d63738b7817.mp4
+https://user-images.githubusercontent.com/93497158/227442631-962a3173-79f8-4be5-a45d-a4614e641ac3.mp4
+
 
