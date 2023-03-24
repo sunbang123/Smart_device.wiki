@@ -44,8 +44,7 @@ void loop() {
 
 <img src="https://user-images.githubusercontent.com/93497158/226109062-745f6627-1aba-4f83-acc6-1b80acc81bf6.png" width="700"/>
 
-- 장치의 연결 순서를 잘못했을 때 위와 같은 에러가 발생할 수 있습니다.
-- GND 회로가 올바르게 연결되어 있는지 확인 합니다. (LED -, -, GND)
+장치의 연결 순서를 잘못했을 때 에러가 발생할 수 있습니다. GND 회로가 올바르게 연결되어 있는지 확인 합니다. (LED -, -, GND)
 
 </br></br>
 
