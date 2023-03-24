@@ -53,7 +53,7 @@ void loop() {
 
 <br>
 
-2-2. 컴파일링이 진행될동안 장치의 오른쪽 버튼(업로드 버튼)을 5초 누른다.
+2-2. 컴파일링이 진행될동안 장치의 오른쪽 버튼(업로드 버튼)을 2초 누른다.
 
 <img src="https://user-images.githubusercontent.com/93497158/227437245-ad8d5b49-03ab-4aa3-9139-25f552a28ff6.jpg" width="700"/>
 
