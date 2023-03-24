@@ -85,7 +85,7 @@ A fatal error occurred: Failed to connect to ESP32: Wrong boot mode detected (0x
 For troubleshooting steps visit: https://docs.espressif.com/projects/esptool/en/latest/troubleshooting.html
 Failed uploading: uploading error: exit status 2
 ```
-위 에러는 ESP32 보드가 부트 모드로 실행되고 있어서 업로드에 실패한 것이다. 보드를 업로드 모드로 전환하면 문제를 해결할 수 있다. 리셋버튼을 눌렀는지 확인하고 설정이 제대로 되었는지 재확인합니다. 자세한 해결 방법: https://docs.espressif.com/projects/esptool/en/latest/troubleshooting.html
+위 에러는 ESP32 보드가 부트 모드로 실행되고 있어서 업로드에 실패한 것이다. 보드를 업로드 모드로 전환하면 문제를 해결할 수 있다. <br> 리셋버튼을 눌렀는지 확인하고 지정보드 설정이 바르게 되었는지 재확인합니다. <br> 자세한 해결 방법: https://docs.espressif.com/projects/esptool/en/latest/troubleshooting.html
 
 ## 정상 실행 결과
 
