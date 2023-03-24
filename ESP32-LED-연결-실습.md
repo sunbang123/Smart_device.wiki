@@ -1,23 +1,3 @@
-## 코드
-
-```
-int LED_BUILTIN = 22; // 내장 LED가 연결된 디지털 핀 번호를 상수 22로 설정합니다.
-void setup() {
-  pinMode(LED_BUILTIN, OUTPUT);
-}
-void loop() {
-  digitalWrite(LED_BUILTIN, HIGH);
-  delay(1000);                    
-  digitalWrite(LED_BUILTIN, LOW); 
-  delay(1000);                    
-}
-```
-
-#### 사용된 함수
- - setup() : 내장 LED가 연결된 디지털 핀을 출력으로 설정합니다.
- - digitalWrite(LED_BUILTIN, HIGH/LOW) : 내장 LED를 켭니다.
- - delay(1000) : 1초 동안 대기합니다.
-
 ## 실행 보고서
 
 #### 아두이노에서 지정보드 설정
@@ -38,6 +18,26 @@ void loop() {
 
 <img src="https://user-images.githubusercontent.com/93497158/226109475-e5d0feb6-a0e2-41fb-8f4d-595bc4a7726a.png" width="700"/>
 </br></br>
+
+## 코드
+
+```
+int LED_BUILTIN = 22; // 내장 LED가 연결된 디지털 핀 번호를 상수 22로 설정합니다.
+void setup() {
+  pinMode(LED_BUILTIN, OUTPUT);
+}
+void loop() {
+  digitalWrite(LED_BUILTIN, HIGH);
+  delay(1000);                    
+  digitalWrite(LED_BUILTIN, LOW); 
+  delay(1000);                    
+}
+```
+
+#### 사용된 함수
+ - setup() : 내장 LED가 연결된 디지털 핀을 출력으로 설정합니다.
+ - digitalWrite(LED_BUILTIN, HIGH/LOW) : 내장 LED를 켭니다.
+ - delay(1000) : 1초 동안 대기합니다.
 
 
 ## 에러
