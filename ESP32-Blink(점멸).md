@@ -62,18 +62,17 @@ void loop() {
 
 2-3. 컴파일이 성공하면 아래의 화면처럼 출력이 되는걸 볼 수 있습니다.
 
-<img src="https://user-images.githubusercontent.com/93497158/224256820-8082baf9-ff0d-4355-9396-7518b5d076a0.png" width="700"/>
+<img src="https://user-images.githubusercontent.com/93497158/227443280-d233f09b-fa62-434d-8fa1-b4282493710c.png" width="700"/>
 
 ## 에러
 
 전력 공급이 안되거나 설정이 미숙할 경우 아래처럼 에러가 날 수 있습니다. 리셋버튼을 눌렀는지 확인하고 설정이 제대로 되었는지 재확인합니다.
 
-<img src="https://user-images.githubusercontent.com/93497158/224262609-ee2240f7-5b31-4d30-8cd3-5ab69a233d71.png" width="700"/>
+<img src="https://user-images.githubusercontent.com/93497158/227443240-9200c904-3cae-4c1b-b218-c0700807773c.png" width="700"/>
 
 <br><br>
 
-- 에러코드
-<br>
+##### 에러코드
 
 ```
 Sketch uses 235913 bytes (17%) of program storage space. Maximum is 1310720 bytes.
@@ -86,7 +85,7 @@ A fatal error occurred: Failed to connect to ESP32: Wrong boot mode detected (0x
 For troubleshooting steps visit: https://docs.espressif.com/projects/esptool/en/latest/troubleshooting.html
 Failed uploading: uploading error: exit status 2
 ```
-
+위 에러는 ESP32 보드가 부트 모드로 실행되고 있어서 업로드에 실패한 것이다. 보드를 업로드 모드(리셋버튼 누를시 작동)로 전환하면 문제를 해결할 수 있다. 자세한 해결 방법: https://docs.espressif.com/projects/esptool/en/latest/troubleshooting.html
 
 ## 정상 실행 결과
 
