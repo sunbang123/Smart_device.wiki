@@ -2,25 +2,6 @@
 # ESP32 Blink(점멸) 과제
 
 
-## 코드
-```
-int LED_BUILTIN = 2;
-// 리셋을 누르거나 보드에 전원을 공급할 때 설정 기능이 한 번 실행됩니다.
-void setup() {
-  // 디지털 핀 LED 초기화_출력으로 내장됨.
-  pinMode(LED_BUILTIN, OUTPUT);
-}
-
-// 루프문을 통해서 LED가 켜졌다 꺼졌다를 계속 반복하도록 합니다.
-void loop() {
-  digitalWrite(LED_BUILTIN, HIGH);  // LED를 켭니다(HIGH는 전압 레벨)
-  delay(1000);                      // 지연시간 1초
-  digitalWrite(LED_BUILTIN, LOW);   // 전압을 낮게 하여 LED를 끕니다.
-  delay(1000);                      // 지연시간 1초
-}
-```
-
-
 ## 실행 보고서
 
 - 아두이노 보드를 컴퓨터와 연결하여 사용하려면 해당 보드의 드라이버를 설치해야 합니다. 드라이버는 하드웨어와 컴퓨터 간의 통신을 가능하게 해주는 역할을 합니다. 아두이노 보드의 드라이버를 설치하면 컴퓨터는 해당 보드를 인식하고, 아두이노 IDE에서 보드를 사용할 수 있습니다.
@@ -45,6 +26,24 @@ void loop() {
 
 <img src="https://user-images.githubusercontent.com/93497158/224256524-dbf7c132-9952-4225-be19-66711a8e16d2.png" width="700"/>
 <br><br>
+
+## 코드
+```
+int LED_BUILTIN = 2;
+// 리셋을 누르거나 보드에 전원을 공급할 때 설정 기능이 한 번 실행됩니다.
+void setup() {
+  // 디지털 핀 LED 초기화_출력으로 내장됨.
+  pinMode(LED_BUILTIN, OUTPUT);
+}
+
+// 루프문을 통해서 LED가 켜졌다 꺼졌다를 계속 반복하도록 합니다.
+void loop() {
+  digitalWrite(LED_BUILTIN, HIGH);  // LED를 켭니다(HIGH는 전압 레벨)
+  delay(1000);                      // 지연시간 1초
+  digitalWrite(LED_BUILTIN, LOW);   // 전압을 낮게 하여 LED를 끕니다.
+  delay(1000);                      // 지연시간 1초
+}
+```
 
 #### 컴파일링 및 실행
 
