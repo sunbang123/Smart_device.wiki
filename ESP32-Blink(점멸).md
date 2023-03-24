@@ -27,7 +27,7 @@
 <img src="https://user-images.githubusercontent.com/93497158/224256524-dbf7c132-9952-4225-be19-66711a8e16d2.png" width="700"/>
 <br><br>
 
-## 코드
+#### 코드
 ```
 int LED_BUILTIN = 2;
 // 리셋을 누르거나 보드에 전원을 공급할 때 설정 기능이 한 번 실행됩니다.
