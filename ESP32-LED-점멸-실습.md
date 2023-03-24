@@ -16,7 +16,7 @@
 
 2-3. 컴파일이 성공하면 아래의 화면처럼 출력이 되는걸 볼 수 있습니다.
 
-<img src="https://user-images.githubusercontent.com/93497158/226109475-e5d0feb6-a0e2-41fb-8f4d-595bc4a7726a.png" width="700"/>
+<img src="https://user-images.githubusercontent.com/93497158/227434778-d48dcf90-c587-44d6-addd-7e098eb8ca73.png" width="700"/>
 </br></br>
 
 #### 코드
