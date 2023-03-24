@@ -52,8 +52,7 @@ void loop() {
 <img src="https://user-images.githubusercontent.com/93497158/226109525-e6cfe4f8-c259-4337-adc9-0e9d4371e116.jpg" width="700"/>
 </br></br>
 
-- GND는 아두이노 보드의 그라운드(Ground)를 의미합니다. 그라운드는 전기 회로에서 전하가 흐르는 기준점으로, 전기적으로 중립적인 지점입니다.
-- 전기 회로를 구성할 때 GND 핀들은 전기 회로에서 전압을 조절하거나 전기 신호를 처리합니다.
+GND는 아두이노 보드의 그라운드(Ground)를 의미합니다. 그라운드는 전기 회로에서 전하가 흐르는 기준점으로, 전기적으로 중립적인 지점입니다. 전기 회로를 구성할 때 GND 핀들은 전기 회로에서 전압을 조절하거나 전기 신호를 처리합니다.
 </br></br>
 
 <img src="https://user-images.githubusercontent.com/93497158/226108429-c28a901e-9c10-4a50-a3c5-64241d17e3df.jpg" width="300"/>
