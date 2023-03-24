@@ -24,7 +24,7 @@
 
 1-3. IDE에서 Tools>Bord>ESP32>ESP32 DEV MODULE(장치 모듈)을 선택한다. 
 
-<img src="https://user-images.githubusercontent.com/93497158/224256524-dbf7c132-9952-4225-be19-66711a8e16d2.png" width="700"/>
+<img src="https://user-images.githubusercontent.com/93497158/227437504-faaa1116-ea49-4666-ba3e-295094aa5405.png" width="700"/>
 <br><br>
 
 #### 코드
@@ -55,7 +55,7 @@ void loop() {
 
 2-2. 컴파일링이 진행될동안 장치의 오른쪽 버튼(리셋버튼)을 5초 누른다.
 
-<img src="https://user-images.githubusercontent.com/93497158/227437245-ad8d5b49-03ab-4aa3-9139-25f552a28ff6.jpg" width="500"/>
+<img src="https://user-images.githubusercontent.com/93497158/227437245-ad8d5b49-03ab-4aa3-9139-25f552a28ff6.jpg" width="700"/>
 
 <br><br>
 
