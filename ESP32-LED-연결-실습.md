@@ -46,6 +46,8 @@ void loop() {
 
 </br></br>
 
+#### 아두이노 핀보드
+
 <img src="https://user-images.githubusercontent.com/93497158/226109525-e6cfe4f8-c259-4337-adc9-0e9d4371e116.jpg" width="700"/>
 </br></br>
 
