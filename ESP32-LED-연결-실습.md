@@ -19,7 +19,7 @@
 <img src="https://user-images.githubusercontent.com/93497158/226109475-e5d0feb6-a0e2-41fb-8f4d-595bc4a7726a.png" width="700"/>
 </br></br>
 
-## 코드
+#### 코드
 
 ```
 int LED_BUILTIN = 22; // 내장 LED가 연결된 디지털 핀 번호를 상수 22로 설정합니다.
