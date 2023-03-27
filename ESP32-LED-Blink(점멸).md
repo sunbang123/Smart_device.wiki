@@ -37,7 +37,7 @@ void loop() {
 #### 사용된 함수
  - setup() : 내장 LED가 연결된 디지털 핀을 출력으로 설정합니다.
  - digitalWrite(LED_BUILTIN, HIGH/LOW) : 내장 LED를 켭니다.
- - delay(1000) : 1초 동안 대기합니다.
+ - delay(1000) : 1초 지연.
 
 
 #### 에러
