@@ -21,8 +21,8 @@
 #### 코드
 
 ```
-int led1 = 22;  // LED 22의 핀 번호
-int led2 = 23;  // LED 23의 핀 번호
+int led1 = 22;  // LED 22의 핀 번호를 변수에 저장
+int led2 = 23;  // LED 23의 핀 번호를 변수에 저장
 
 void setup() {
   pinMode(led1, OUTPUT);
@@ -40,9 +40,9 @@ void loop() {
 ```
 
 #### 사용된 함수
- - setup() : 내장 LED가 연결된 디지털 핀을 출력으로 설정합니다.
- - digitalWrite(LED_BUILTIN, HIGH/LOW) : 내장 LED를 켭니다.
- - delay(1000) : 1초 동안 대기합니다.
+ - pinMode(): led1과 led2 핀을 출력 모드로 설정
+ - digitalWrite(): led1 핀을 HIGH(켜짐)으로 설정하고 led2 핀을 LOW(꺼짐)으로 설정
+ - delay(1000) : 1초 지연
 
 ## 저항 실험
 -> 브레드보드 사용법
