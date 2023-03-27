@@ -21,15 +21,21 @@
 #### 코드
 
 ```
-int LED_BUILTIN = 22; // 내장 LED가 연결된 디지털 핀 번호를 상수 22로 설정합니다.
+int led1 = 22;  // LED 22의 핀 번호
+int led2 = 23;  // LED 23의 핀 번호
+
 void setup() {
-  pinMode(LED_BUILTIN, OUTPUT);
+  pinMode(led1, OUTPUT);
+  pinMode(led2, OUTPUT);
 }
+
 void loop() {
-  digitalWrite(LED_BUILTIN, HIGH);
-  delay(1000);                    
-  digitalWrite(LED_BUILTIN, LOW); 
-  delay(1000);                    
+  digitalWrite(led1, HIGH);
+  digitalWrite(led2, LOW);
+  delay(1000);
+  digitalWrite(led1, LOW);
+  digitalWrite(led2, HIGH);
+  delay(1000);
 }
 ```
 
