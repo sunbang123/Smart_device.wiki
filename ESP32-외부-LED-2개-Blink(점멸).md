@@ -50,6 +50,8 @@ void loop() {
 
 ## 회로도
 
+<img src="https://user-images.githubusercontent.com/93497158/228120197-bc5d7635-4ad4-4a91-b7c5-5df81fabec22.jpg" width="500">
+
 ## 컴파일 결과
 
 https://user-images.githubusercontent.com/93497158/228115484-1b1b59a9-b2a2-464b-9e40-677994275d1e.mp4
