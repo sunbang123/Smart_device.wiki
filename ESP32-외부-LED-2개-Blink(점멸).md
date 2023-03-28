@@ -54,7 +54,30 @@ void loop() {
 
 https://user-images.githubusercontent.com/93497158/228115484-1b1b59a9-b2a2-464b-9e40-677994275d1e.mp4
 
-## 저항 실험
+## 저항 실험: 저항값이 다른 저항을 연결하면 LED 밝기에 차이가 있을까?
+
+
+준비물
+- 저항1(주황색, 주황색, 갈색, 금색)
+- 저항2(빨간색, 보라색, 검은색, 검은색, 갈색)
+- 저항3(갈색, 빨간색, 갈색, 금색)
+
+옴 계산법: V=IR, <= V(전압), I(전류), R(저항)
+
+#### 저항 색상코드(4밴드, 5밴드, 6밴드)
+
+<img src="https://user-images.githubusercontent.com/93497158/228117223-5ddbf6cc-5546-4bc7-a6dc-27e4744d3de8.gif" width="500">
+
+4 자리 색상 코드는 첫 번째 띠와 두 번째 띠는 두 자리의 숫자를 나타내고, 세 번째 띠는 배율, 네 번째 띠는 오차를 나타내는 코드이다. 보통 앞뒤를 구별하기 위해, 세 번째 띠까지 간격이 좁고, 네 번째 띠는 간격이 넓게 표시 한다.
+계산법 예) 빨강, 빨강, 검정, 금색 : 22 x 1 = 22Ω, 오차 ±5%
+
+저항1: 주황색, 주황색, 갈색, 금색 => 33 x 10 = 330Ω, 오차 ±5%
+
+저항2: 빨간색, 보라색, 검은색, 검은색, 갈색 => 270 x 1 = 270Ω, 오차 ±270%
+
+저항3: 갈색, 빨간색, 갈색, 금색 => 12 x 10 = 120Ω, 오차 ±5%
+
+#### 실험 결과
 
 - 330Ω
 
@@ -62,9 +85,9 @@ https://user-images.githubusercontent.com/93497158/228115484-1b1b59a9-b2a2-464b-
 
 - 270Ω
 
-<img src="https://user-images.githubusercontent.com/93497158/228115686-8dd3d3fa-8c30-45c4-a496-91f7b5c9c312.jpg" width="500">
-
+<img src="https://user-images.githubusercontent.com/93497158/228115702-8c3928ba-9d42-4b35-9b82-82399b06eb9c.jpg" width="500">
 
 - 120Ω
 
-<img src="https://user-images.githubusercontent.com/93497158/228115702-8c3928ba-9d42-4b35-9b82-82399b06eb9c.jpg" width="500">
+<img src="https://user-images.githubusercontent.com/93497158/228115686-8dd3d3fa-8c30-45c4-a496-91f7b5c9c312.jpg" width="500">
+
