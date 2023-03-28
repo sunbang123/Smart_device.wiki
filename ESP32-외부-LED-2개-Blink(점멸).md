@@ -48,14 +48,23 @@ void loop() {
  - digitalWrite(): led1 핀을 HIGH(켜짐)으로 설정하고 led2 핀을 LOW(꺼짐)으로 설정
  - delay(1000) : 1초 지연
 
+## 회로도
+
+## 컴파일 결과
+
+https://user-images.githubusercontent.com/93497158/228115484-1b1b59a9-b2a2-464b-9e40-677994275d1e.mp4
+
 ## 저항 실험
--> 브레드보드 사용법
--> LED는 극성이 있음
--> 330옴 저항을 직렬로 연결
--> 저항을 직렬로 연결하는 이유는?
--> 120 옴을 연결하면 무엇이 달라지나?
 
-## 정상 실행 결과
+- 330Ω
+
+<img src="https://user-images.githubusercontent.com/93497158/228115695-70f5a5fd-83a4-44ac-aee8-3497982687b5.jpg" width="500">
+
+- 270Ω
+
+<img src="https://user-images.githubusercontent.com/93497158/228115686-8dd3d3fa-8c30-45c4-a496-91f7b5c9c312.jpg" width="500">
 
 
-https://user-images.githubusercontent.com/93497158/227442631-962a3173-79f8-4be5-a45d-a4614e641ac3.mp4
+- 120Ω
+
+<img src="https://user-images.githubusercontent.com/93497158/228115702-8c3928ba-9d42-4b35-9b82-82399b06eb9c.jpg" width="500">
