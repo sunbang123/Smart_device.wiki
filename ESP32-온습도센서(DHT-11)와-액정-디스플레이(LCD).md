@@ -127,6 +127,10 @@ https://user-images.githubusercontent.com/93497158/230020383-d981d863-6402-4e36-
 
 - 준비물 : LCD, 온습도센서, ESP32, 브래드보드, 점퍼케이블 7개
 
+#### 회로도
+
+<img src="https://user-images.githubusercontent.com/93497158/230029597-7c7f08bf-92fd-42fb-b3b4-571079e64188.jpg" width="700"/>
+
 #### 순서
 
 1. DHT 11 온습도 센서를 양극+에 연결한다.
