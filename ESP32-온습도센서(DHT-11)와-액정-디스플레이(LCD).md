@@ -44,7 +44,7 @@
 #include <DHT.h>
 
 #define DHTPIN 13     // DHT11 센서 핀 번호
-#define DHTTYPE DHT11 // DHT11 센서 초기화
+#define DHTTYPE DHT11 // DHT11 센서 타입설정
 DHT dht(DHTPIN, DHT11);
 
 void setup() {
