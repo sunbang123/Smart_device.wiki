@@ -36,7 +36,7 @@
 
 1. DHT 11 온습도 센서를 양극+에 연결한다.
 2. 점퍼케이블을 GND핀 - GND, DATA핀 - PIN 13, VCC핀 - 3.3V에 연결한다.
-3. 컴파일링을 통해 전원을 공급하고 아두이노에서 시리얼 모니터 창을 확인한다. 출력: Temp: xx.x, xx.x *C
+3. 코드를 컴파일하고 아두이노 보드에 업로드하여 실행한 후, 아두이노에서 시리얼 모니터 창을 확인한다. 출력: Temp: xx.x, xx.x *C
 
 #### 컴파일링 및 실행
 
@@ -88,7 +88,7 @@ void loop() {
 
 1. 아두이노 라이브러리에서 LiquidCrystal by Arduino,Adafruit를 설치한다.
 2. LCD에 연결한 점퍼케이블(암-수)을 GND핀 - GND, VCC핀 - 5V, SDA핀 - PIN 21, SCL핀 - PIN 22에 연결한다.
-3. 컴파일링을 통해 전원을 공급하고 LCD 패널에 "Hello world"가 출력되는지 확인한다.
+3. 코드를 컴파일하고 아두이노 보드에 업로드하여 실행한 후, LCD 패널에 "Hello world"가 출력되는지 확인한다.
 
 #### 컴파일링 및 실행
 
@@ -137,7 +137,7 @@ https://user-images.githubusercontent.com/93497158/230020383-d981d863-6402-4e36-
 2. 점퍼케이블을 GND핀 - GND, DATA핀 - PIN 13, VCC핀 - 3.3V에 연결한다.
 3. 아두이노 라이브러리에서 LiquidCrystal by Arduino,Adafruit를 설치한다.
 4. LCD에 연결한 점퍼케이블(암-수)을 GND핀 - GND, VCC핀 - 5V, SDA핀 - PIN 21, SCL핀 - PIN 22에 연결한다.
-5. 컴파일링을 통해 전원을 공급하고 LCD 패널에 온습도가 출력되는지 확인한다. 출력: Temp: xx.x, xx.x *C
+5. 코드를 컴파일하고 아두이노 보드에 업로드하여 실행한 후, LCD 패널에 온습도가 출력되는지 확인한다. 출력: Temp: xx.x, xx.x *C
 
 #### 컴파일링 및 실행
 
