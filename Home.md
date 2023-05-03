@@ -15,3 +15,5 @@ Welcome to the Smart_device wiki!
 [6. ESP32 블루투스 연결](https://github.com/sunbang123/Smart_device/wiki/6.-ESP32-%EB%B8%94%EB%A3%A8%ED%88%AC%EC%8A%A4-%EC%97%B0%EA%B2%B0) </br>
 
 [8. Node Red 설치, 사용 실습](https://github.com/sunbang123/Smart_device/wiki/8.-Node-Red-%EC%84%A4%EC%B9%98,-%EC%82%AC%EC%9A%A9-%EC%8B%A4%EC%8A%B5) </br>
+
+[9. ThingSpeak](https://github.com/sunbang123/Smart_device/wiki/9.-ThingSpeak)
