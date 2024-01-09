@@ -18,7 +18,7 @@ Welcome to the Smart_device wiki!
 
 [9. ThingSpeak](https://github.com/sunbang123/Smart_device/wiki/9.-ThingSpeak)
 
-[10. ThingSpeak DHT11 WIFI](https://github.com/sunbang123/Smart_device/wiki/10.-ThingSpeak-DHT11-WIFI)
+[10. ThingSpeak DHT11 WIFI](10.-ThingSpeak-DHT11-WIFI)
 
 [11. Node Red HTTP GET](https://github.com/sunbang123/Smart_device/wiki/11.-Node-Red-HTTP-GET)
 
